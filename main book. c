@@ -1,0 +1,57 @@
+📖 RECORD BOOK - Page 1
+*Ex No: 01*
+*Date:*
+*AIM:*
+Tamil word-a English-la translate pandra oru Menu Based Application-a C Language-la ezhudha vendum.
+*ALGORITHM:*
+1. Start
+2. Menu-va display pannu - 1 to 7 Options + 0 Exit
+3. User kitta choice vaangu
+4. Choice = 0 na, Exit pannu
+5. Choice = 1 na, Tamil word vaangu, `strcmp` vachu check panni English meaning + Example kaatu
+6. Choice = 2 to 6 na, andha category words-a kaatu
+7. Choice = 7 na, Surprise Word kaatu
+8. Wrong choice na, "Wrong choice" nu kaatu
+9. Steps 2 to 8-a user Exit varaikum repeat pannu
+10. Stop
+*PROGRAM:*
+`main.c` la irukura full code-a inga ezhudhu - Naan munnadi kudutha code-a apdiye ezhudhu.
+---
+📖 RECORD BOOK - Page 2 - OUTPUT
+
+  🌐 TAMIL - ENGLISH TRANSLATOR - in C
+  Author: hemalatha252008-sketch
+
+
+--- MENU ---
+1. Tamil Word vachu Thedu
+2. Ellam Words Paaru
+3. Family Words
+4. Food Words
+5. Daily Use Words
+6. Easy Words - Beginners
+7. Surprise Word
+0. Exit
+Un choice: 1
+Tamil word sollu: vanakkam
+
+Tamil: Vanakkam
+English: Hello
+Example: Vanakkam, eppadi iruka?
+
+
+Un choice: 0
+Thanks! Nandri! Bye Thaliva!
+*RESULT:*
+Program successful-a execute aachu, Tamil word-ku correct-a English meaning vandhuchu. Adhanal Aim achieved.
+---
+📖 VIVA QUESTIONS - Mam kekuradhu idhu dhan!
+*Q1: `strcmp` enna pannum?*
+Ans: Rendu string-a compare pannum. Same-a irundha 0 return pannum.
+*Q2: `while(1)` enna?*
+Ans: Infinite Loop. User Exit kudukum varaikum program odum.
+*Q3: Function enna use?*
+Ans: `showWord()` - Oru word-a neat-a print panna use pannom. Thirumba thirumba ezhudha venam.
+*Q4: `scanf("%s")` enna?*
+Ans: User kitta oru word vaanguradhu ku.
+Idha ezhudhitiya? Unakku `main.c` code-um venuma, illana indha Book mattum podhuma?
