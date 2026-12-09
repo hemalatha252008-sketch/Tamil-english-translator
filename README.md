@@ -1,6 +1,6 @@
 
 live project link 🖇️
-https://pz.run/6hbnUbnm4qb4l
+https://onecompiler.com/c/45bkhugy7
 ### 📁 Repo Name:
 `tamil-english-translator`
 ├── main.c
