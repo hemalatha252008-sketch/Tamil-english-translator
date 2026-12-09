@@ -1,6 +1,6 @@
 
 live project link 🖇️
-https://onecompiler.com/c
+https://pz.run/6hbnUbnm4qb4l
 
 
 
