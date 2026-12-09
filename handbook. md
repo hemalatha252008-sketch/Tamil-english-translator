@@ -1,0 +1,39 @@
+# 📖 HANDBOOK - Tamil - English Translator in C
+
+**Project:** Tamil - English Translator
+**Language:** C Language
+**Author:** karthikeyan22072008
+
+---
+
+## 1. AIM
+Tamil word-kku English meaning kandupudikkira oru simple Menu Based App-a C Language la seiyanum.
+
+## 2. APP LA ENNA IRUKU?
+1. Tamil Word vachu Thedu
+2. Ellam Words Paaru
+3. Family Words
+4. Food Words
+5. Daily Use Words
+6. Easy Words - Beginners
+7. Surprise Word
+0. Exit
+
+## 3. ALGORITHM
+1. Start
+2. Menu-va display pannu - 1 to 7 Options + 0 Exit
+3. User kitta choice vaangu
+4. Choice = 0 na, Exit pannu
+5. Choice = 1 na, Tamil word vaangu, `strcmp` vachu check panni English meaning + Example kaatu
+6. Choice = 2 to 6 na, andha category words-a kaatu
+7. Choice = 7 na, Surprise Word kaatu
+8. Wrong choice na, "Wrong choice" nu kaatu
+9. Steps 2 to 8-a user Exit varaikum repeat pannu
+10. Stop
+
+## 4. IMPORTANT CONCEPTS
+
+### a) `strcmp` enna pannum?
+Rendu string-a compare pannum. Same-a irundha `0` return pannum.
+```c
+if(strcmp(word, "
